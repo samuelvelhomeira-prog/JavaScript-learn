@@ -1,0 +1,643 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS | Productivity</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-cube"></i>
+                </div>
+                <h2>NEXUS</h2>
+            </div>
+
+            <div class="profile">
+                <div class="profile-avatar">S</div>
+
+                <div class="profile-info">
+                    <h4>Samuel</h4>
+                    <span>Personal workspace</span>
+                </div>
+
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+
+            <span class="menu-label">WORKSPACE</span>
+
+            <nav class="navigation">
+
+                <a href="#" class="nav-link active" data-page="dashboard">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="#" class="nav-link" data-page="tasks">
+                    <i class="fa-solid fa-list-check"></i>
+                    <span>My Tasks</span>
+                    <span class="nav-number">08</span>
+                </a>
+
+                <a href="#" class="nav-link" data-page="habits">
+                    <i class="fa-solid fa-fire"></i>
+                    <span>Habits</span>
+                </a>
+
+                <a href="#" class="nav-link" data-page="calendar">
+                    <i class="fa-regular fa-calendar"></i>
+                    <span>Calendar</span>
+                </a>
+
+            </nav>
+
+            <span class="menu-label second-label">TOOLS</span>
+
+            <nav class="navigation">
+
+                <a href="#" class="nav-link" data-page="focus">
+                    <i class="fa-solid fa-stopwatch"></i>
+                    <span>Focus Timer</span>
+                </a>
+
+                <a href="#" class="nav-link" data-page="analytics">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Analytics</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <div class="upgrade-card">
+                    <div class="upgrade-icon">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+
+                    <h4>Stay productive</h4>
+                    <p>Small steps create big results.</p>
+
+                    <button class="upgrade-button">
+                        Explore more
+                    </button>
+                </div>
+
+                <a href="#" class="settings-link" data-page="settings">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Settings</span>
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+
+            <header class="topbar">
+
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <i class="fa-solid fa-chevron-right"></i>
+                    <strong id="current-page">Dashboard</strong>
+                </div>
+
+                <div class="topbar-actions">
+
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Search anything..." id="search-input">
+                        <span>⌘ K</span>
+                    </div>
+
+                    <button class="icon-button" id="theme-button">
+                        <i class="fa-regular fa-moon"></i>
+                    </button>
+
+                    <button class="icon-button notification-button">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="notification-dot"></span>
+                    </button>
+
+                    <div class="top-avatar">S</div>
+
+                </div>
+
+            </header>
+
+
+            <!-- DASHBOARD PAGE -->
+
+            <section class="page dashboard-page" id="dashboard">
+
+                <div class="welcome-section">
+
+                    <div>
+                        <span class="date-label">MONDAY, DECEMBER 28</span>
+                        <h1>Good morning, Samuel <span>✦</span></h1>
+                        <p>Here's what's happening with your productivity today.</p>
+                    </div>
+
+                    <button class="primary-button" id="add-task-button">
+                        <i class="fa-solid fa-plus"></i>
+                        New task
+                    </button>
+
+                </div>
+
+
+                <!-- STATISTICS -->
+
+                <div class="stats-grid">
+
+                    <article class="stat-card">
+
+                        <div class="stat-top">
+                            <span>Tasks completed</span>
+                            <div class="stat-icon purple">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                        </div>
+
+                        <h2 id="completed-stat">24</h2>
+
+                        <div class="stat-footer">
+                            <span class="positive">+12.5%</span>
+                            <span>vs last week</span>
+                        </div>
+
+                    </article>
+
+
+                    <article class="stat-card">
+
+                        <div class="stat-top">
+                            <span>Focus hours</span>
+                            <div class="stat-icon green">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                        </div>
+
+                        <h2 id="focus-stat">18.5h</h2>
+
+                        <div class="stat-footer">
+                            <span class="positive">+8.2%</span>
+                            <span>vs last week</span>
+                        </div>
+
+                    </article>
+
+
+                    <article class="stat-card">
+
+                        <div class="stat-top">
+                            <span>Current streak</span>
+                            <div class="stat-icon orange">
+                                <i class="fa-solid fa-fire"></i>
+                            </div>
+                        </div>
+
+                        <h2 id="streak-stat">12 days</h2>
+
+                        <div class="stat-footer">
+                            <span class="positive">+2 days</span>
+                            <span>personal record</span>
+                        </div>
+
+                    </article>
+
+
+                    <article class="stat-card">
+
+                        <div class="stat-top">
+                            <span>Productivity score</span>
+                            <div class="stat-icon blue">
+                                <i class="fa-solid fa-chart-simple"></i>
+                            </div>
+                        </div>
+
+                        <h2 id="score-stat">87%</h2>
+
+                        <div class="stat-footer">
+                            <span class="positive">+5.4%</span>
+                            <span>vs last week</span>
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- MIDDLE CONTENT -->
+
+                <div class="content-grid">
+
+                    <!-- PRODUCTIVITY CHART -->
+
+                    <section class="panel productivity-panel">
+
+                        <div class="panel-header">
+
+                            <div>
+                                <h3>Productivity overview</h3>
+                                <p>Your activity throughout the week</p>
+                            </div>
+
+                            <select id="chart-filter">
+                                <option value="week">This week</option>
+                                <option value="month">This month</option>
+                                <option value="year">This year</option>
+                            </select>
+
+                        </div>
+
+
+                        <div class="chart-summary">
+
+                            <div>
+                                <h2>32.4h</h2>
+                                <span>Total focus time</span>
+                            </div>
+
+                            <span class="chart-growth">
+                                <i class="fa-solid fa-arrow-trend-up"></i>
+                                14.8%
+                            </span>
+
+                        </div>
+
+
+                        <div class="chart">
+
+                            <div class="chart-y-axis">
+                                <span>10h</span>
+                                <span>8h</span>
+                                <span>6h</span>
+                                <span>4h</span>
+                                <span>2h</span>
+                                <span>0h</span>
+                            </div>
+
+                            <div class="chart-area">
+
+                                <div class="chart-grid-lines">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+
+                                <div class="chart-bars">
+
+                                    <div class="bar-container">
+                                        <div class="bar" style="height: 45%"></div>
+                                        <span>Mon</span>
+                                    </div>
+
+                                    <div class="bar-container">
+                                        <div class="bar" style="height: 75%"></div>
+                                        <span>Tue</span>
+                                    </div>
+
+                                    <div class="bar-container">
+                                        <div class="bar" style="height: 55%"></div>
+                                        <span>Wed</span>
+                                    </div>
+
+                                    <div class="bar-container">
+                                        <div class="bar" style="height: 90%"></div>
+                                        <span>Thu</span>
+                                    </div>
+
+                                    <div class="bar-container">
+                                        <div class="bar" style="height: 65%"></div>
+                                        <span>Fri</span>
+                                    </div>
+
+                                    <div class="bar-container">
+                                        <div class="bar" style="height: 35%"></div>
+                                        <span>Sat</span>
+                                    </div>
+
+                                    <div class="bar-container">
+                                        <div class="bar" style="height: 80%"></div>
+                                        <span>Sun</span>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- DAILY GOALS -->
+
+                    <section class="panel goals-panel">
+
+                        <div class="panel-header">
+                            <div>
+                                <h3>Daily goals</h3>
+                                <p>Keep moving forward</p>
+                            </div>
+
+                            <button class="small-icon-button">
+                                <i class="fa-solid fa-ellipsis"></i>
+                            </button>
+                        </div>
+
+
+                        <div class="goal-progress">
+
+                            <div class="progress-circle">
+                                <div class="progress-inner">
+                                    <strong id="goal-percentage">75%</strong>
+                                    <span>Completed</span>
+                                </div>
+                            </div>
+
+                            <p>You've completed 3 of 4 daily goals.</p>
+
+                        </div>
+
+
+                        <div class="goal-list">
+
+                            <label class="goal-item">
+                                <input type="checkbox" checked>
+                                <span>Morning workout</span>
+                                <i class="fa-solid fa-dumbbell"></i>
+                            </label>
+
+                            <label class="goal-item">
+                                <input type="checkbox" checked>
+                                <span>Read 20 pages</span>
+                                <i class="fa-solid fa-book"></i>
+                            </label>
+
+                            <label class="goal-item">
+                                <input type="checkbox" checked>
+                                <span>Study programming</span>
+                                <i class="fa-solid fa-code"></i>
+                            </label>
+
+                            <label class="goal-item">
+                                <input type="checkbox">
+                                <span>Practice German</span>
+                                <i class="fa-solid fa-language"></i>
+                            </label>
+
+                        </div>
+
+                    </section>
+
+                </div>
+
+
+                <!-- BOTTOM CONTENT -->
+
+                <div class="bottom-grid">
+
+                    <!-- TASKS -->
+
+                    <section class="panel tasks-panel">
+
+                        <div class="panel-header">
+
+                            <div>
+                                <h3>Today's tasks</h3>
+                                <p>You have 4 tasks remaining</p>
+                            </div>
+
+                            <a href="#" class="view-all" data-page="tasks">
+                                View all <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+
+                        </div>
+
+
+                        <div class="task-list" id="task-list">
+
+                            <div class="task-item" data-id="1">
+
+                                <input type="checkbox" class="task-checkbox">
+
+                                <div class="task-info">
+                                    <h4>Finish website layout</h4>
+                                    <span>Development · 10:00 AM</span>
+                                </div>
+
+                                <span class="priority high">High</span>
+
+                                <button class="task-more">
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </button>
+
+                            </div>
+
+
+                            <div class="task-item" data-id="2">
+
+                                <input type="checkbox" class="task-checkbox">
+
+                                <div class="task-info">
+                                    <h4>Study JavaScript arrays</h4>
+                                    <span>Learning · 02:00 PM</span>
+                                </div>
+
+                                <span class="priority medium">Medium</span>
+
+                                <button class="task-more">
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </button>
+
+                            </div>
+
+
+                            <div class="task-item" data-id="3">
+
+                                <input type="checkbox" class="task-checkbox">
+
+                                <div class="task-info">
+                                    <h4>Complete weekly report</h4>
+                                    <span>Work · 04:00 PM</span>
+                                </div>
+
+                                <span class="priority high">High</span>
+
+                                <button class="task-more">
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </button>
+
+                            </div>
+
+
+                            <div class="task-item" data-id="4">
+
+                                <input type="checkbox" class="task-checkbox">
+
+                                <div class="task-info">
+                                    <h4>Read German vocabulary</h4>
+                                    <span>Personal · 08:00 PM</span>
+                                </div>
+
+                                <span class="priority low">Low</span>
+
+                                <button class="task-more">
+                                    <i class="fa-solid fa-ellipsis"></i>
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- FOCUS TIMER -->
+
+                    <section class="panel focus-panel">
+
+                        <div class="panel-header">
+                            <div>
+                                <h3>Focus session</h3>
+                                <p>Stay focused on what matters</p>
+                            </div>
+
+                            <i class="fa-solid fa-stopwatch focus-heading-icon"></i>
+                        </div>
+
+
+                        <div class="timer-container">
+
+                            <div class="timer-circle">
+                                <div class="timer-inner">
+                                    <span class="timer-label">FOCUS TIME</span>
+                                    <h1 id="timer">25:00</h1>
+                                    <span class="timer-status">Ready to focus</span>
+                                </div>
+                            </div>
+
+                        </div>
+
+
+                        <div class="timer-controls">
+
+                            <button class="timer-button reset-button" id="reset-timer">
+                                <i class="fa-solid fa-rotate-left"></i>
+                            </button>
+
+                            <button class="timer-button start-button" id="start-timer">
+                                <i class="fa-solid fa-play"></i>
+                                Start session
+                            </button>
+
+                            <button class="timer-button reset-button" id="pause-timer">
+                                <i class="fa-solid fa-pause"></i>
+                            </button>
+
+                        </div>
+
+                        <div class="timer-presets">
+                            <button class="preset active" data-time="25">25 min</button>
+                            <button class="preset" data-time="45">45 min</button>
+                            <button class="preset" data-time="60">60 min</button>
+                        </div>
+
+                    </section>
+
+                </div>
+
+
+                <!-- FOOTER -->
+
+                <footer class="footer">
+                    <span>© 2026 NEXUS Workspace</span>
+                    <span>Designed for better days.</span>
+                </footer>
+
+            </section>
+
+
+            <!-- OTHER PAGES -->
+
+            <section class="page placeholder-page hidden" id="tasks">
+                <div class="placeholder-content">
+                    <i class="fa-solid fa-list-check"></i>
+                    <h1>My Tasks</h1>
+                    <p>Your task management workspace.</p>
+                </div>
+            </section>
+
+            <section class="page placeholder-page hidden" id="habits">
+                <div class="placeholder-content">
+                    <i class="fa-solid fa-fire"></i>
+                    <h1>Habits</h1>
+                    <p>Build consistency, one day at a time.</p>
+                </div>
+            </section>
+
+            <section class="page placeholder-page hidden" id="calendar">
+                <div class="placeholder-content">
+                    <i class="fa-regular fa-calendar"></i>
+                    <h1>Calendar</h1>
+                    <p>Organize your days and upcoming events.</p>
+                </div>
+            </section>
+
+            <section class="page placeholder-page hidden" id="focus">
+                <div class="placeholder-content">
+                    <i class="fa-solid fa-stopwatch"></i>
+                    <h1>Focus Timer</h1>
+                    <p>Your personal focus environment.</p>
+                </div>
+            </section>
+
+            <section class="page placeholder-page hidden" id="analytics">
+                <div class="placeholder-content">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <h1>Analytics</h1>
+                    <p>Understand your productivity.</p>
+                </div>
+            </section>
+
+            <section class="page placeholder-page hidden" id="settings">
+                <div class="placeholder-content">
+                    <i class="fa-solid fa-gear"></i>
+                    <h1>Settings</h1>
+                    <p>Customize your workspace.</p>
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
